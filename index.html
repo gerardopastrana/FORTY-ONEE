@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FOTY-ONE | Deportes de Combate</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#111;
+    color:white;
+}
+
+header{
+    background:#000;
+    padding:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-bottom:2px solid #d40000;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:bold;
+    color:#ff2b2b;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+}
+
+.hero{
+    text-align:center;
+    padding:80px 20px;
+    background:linear-gradient(rgba(0,0,0,.7), rgba(0,0,0,.7)),
+    url("https://images.unsplash.com/photo-1549719386-74dfcbf7dbed");
+    background-size:cover;
+    background-position:center;
+}
+
+.hero h1{
+    font-size:50px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    background:#d40000;
+    color:white;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+.filtros{
+    padding:30px;
+    text-align:center;
+}
+
+select{
+    padding:10px;
+    margin:10px;
+}
+
+.productos{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:30px;
+}
+
+.card{
+    background:#1a1a1a;
+    border-radius:10px;
+    overflow:hidden;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card h3{
+    padding:10px;
+}
+
+.card p{
+    padding:0 10px 10px;
+    color:#ccc;
+}
+
+.precio{
+    color:#ff2b2b;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.login{
+    background:#1a1a1a;
+    margin:30px;
+    padding:20px;
+    border-radius:10px;
+}
+
+.login input{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+}
+
+.login button{
+    background:#d40000;
+    color:white;
+    border:none;
+    padding:12px;
+    width:100%;
+    cursor:pointer;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:black;
+    margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">FOTY-ONE</div>
+
+    <nav>
+        <a href="#">Inicio</a>
+        <a href="#">Tienda</a>
+        <a href="#">Ofertas</a>
+        <a href="#">Contacto</a>
+        <a href="#">Mi Cuenta</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>FOTY-ONE</h1>
+    <p>Accesorios y ropa para guerreros de BJJ, Muay Thai, Boxeo, MMA y Kickboxing.</p>
+    <a href="#" class="btn">Explorar Productos</a>
+</section>
+
+<section class="filtros">
+    <h2>Filtros</h2>
+
+    <select>
+        <option>Todos los deportes</option>
+        <option>BJJ</option>
+        <option>Muay Thai</option>
+        <option>Kickboxing</option>
+        <option>Boxeo</option>
+        <option>MMA</option>
+    </select>
+
+    <select>
+        <option>Precio</option>
+        <option>Menos de $500</option>
+        <option>$500 - $1000</option>
+        <option>Más de $1000</option>
+    </select>
+
+    <select>
+        <option>Talla</option>
+        <option>CH</option>
+        <option>M</option>
+        <option>G</option>
+        <option>XG</option>
+    </select>
+</section>
+
+<section class="productos">
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438">
+        <h3>Guantes MMA</h3>
+        <p class="precio">$799 MXN</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b">
+        <h3>Espinilleras Muay Thai</h3>
+        <p class="precio">$1,299 MXN</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1571019613914-85f342c55f55">
+        <h3>Rashguard BJJ</h3>
+        <p class="precio">$649 MXN</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61">
+        <h3>Playera FOTY-ONE</h3>
+        <p class="precio">$399 MXN</p>
+    </div>
+
+</section>
+
+<section class="login">
+    <h2>Iniciar Sesión</h2>
+
+    <input type="email" placeholder="Correo electrónico">
+    <input type="password" placeholder="Contraseña">
+
+    <button>Ingresar</button>
+
+    <br><br>
+
+    <button>Crear Cuenta</button>
+</section>
+
+<footer>
+    <p>© 2026 FOTY-ONE | Fight Your Own Way</p>
+</footer>
+
+</body>
+</html>
